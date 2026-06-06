@@ -1,0 +1,10 @@
+id,person_name,amount,is_active,is_cash,code,description,bank_account_id,created_at,updated_at
+1,Juana Vargas,750.00,0,0,DEBT_2026_02_36190,She lend me some cash to buy 4 pounds of chicken meat,NULL,2026-02-04 23:26:01,2026-02-13 18:24:36
+2,Juana Vargas,2000.00,0,0,DEBT_2026_02_26478,She lend me this money to buy the cellphone,5,2026-02-23 21:50:05,2026-04-30 19:58:22
+3,Alice,4000.00,0,0,DEBT_2026_02_24695,Money for buying a cellphone,19,2026-02-26 19:25:37,2026-04-26 03:27:06
+4,Alice,1000.00,0,0,DEBT_2026_03_57377,She transfered me money for giving it to her in cash,19,2026-03-12 15:16:10,2026-03-12 15:16:19
+5,Juana Vargas,250.00,0,0,DEBT_2026_03_59634,Queso Seco,NULL,2026-03-14 16:50:51,2026-03-14 16:51:07
+6,Juana Vargas ,300.00,0,1,DEBT_2026_03_80169,Asked her for some money to go to the barbershop,NULL,2026-03-14 21:36:57,2026-03-15 14:48:54
+7,Alice ,150.00,0,1,DEBT_2026_04_61215,I asked her for cash to pay uber,NULL,2026-04-13 14:43:22,2026-04-13 14:43:43
+8,Alice,65.00,0,1,DEBT_2026_05_77174,Gave me some cash,NULL,2026-05-11 20:40:51,2026-05-13 13:43:56
+9,Neno,100.00,0,1,DEBT_2026_05_27702,Uber credits,NULL,2026-05-27 13:19:48,2026-05-27 13:20:01

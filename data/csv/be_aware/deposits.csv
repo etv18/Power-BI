@@ -1,0 +1,2 @@
+id,amount,description,code,bank_account_id,created_at,updated_at
+1,2000.00,I gave 2k to Alice so she transferred to me that money,DPT_2026_03_38639,19,2026-03-16 13:14:41,NULL
