@@ -1,0 +1,515 @@
+"id","amount","is_cash","credit_card_id","bank_account_id","expense_category_id","code","description","created_at","updated_at"
+"38","4150.00","0",NULL,"2","8","TEMP",,"2025-11-08 18:53:25","2025-11-08 19:07:01"
+"40","1292.58","0",NULL,"2","1","TEMP",,"2025-11-08 18:59:16",NULL
+"41","5000.00","0",NULL,"2","9","TEMP",,"2025-11-08 19:00:15",NULL
+"42","2800.00","0",NULL,"5","8","TEMP",,"2025-11-09 02:25:27","2025-11-09 20:19:38"
+"43","131.68","0",NULL,"2","1","TEMP",,"2025-11-09 02:26:46","2025-11-09 20:33:33"
+"47","4000.00","0",NULL,"2","8","TEMP",,"2025-11-10 15:27:37",NULL
+"48","1469.34","0",NULL,"2","8","TEMP",,"2025-11-10 23:32:52",NULL
+"57","1000.00","0",NULL,"5","8","TEMP",,"2025-11-14 19:38:43","2025-11-16 09:54:54"
+"58","120.00","0",NULL,"5","10","TEMP",,"2025-11-16 09:56:15",NULL
+"59","118.00","0",NULL,"5","8","TEMP",,"2025-11-16 09:57:12",NULL
+"60","600.00","0",NULL,"5","10","TEMP",,"2025-11-16 09:58:02",NULL
+"61","300.00","0",NULL,"19","3","TEMP",,"2025-11-16 10:05:46",NULL
+"65","848.62","0",NULL,"19","1","TEMP","Ole","2025-11-16 23:25:21",NULL
+"66","917.72","0",NULL,"19","1","TEMP","Ole","2025-11-16 23:25:59",NULL
+"67","120.00","0",NULL,"19","1","TEMP","Helados Bon Ron pasas","2025-11-16 23:28:06",NULL
+"68","161.99","0",NULL,"2","1","TEMP","Weekend alice","2025-11-17 19:20:08",NULL
+"69","200.46","0",NULL,"2","1","TEMP","Weekend alice","2025-11-17 19:20:26",NULL
+"70","2503.00","0",NULL,"5","8","TEMP","Alice me dio 2500 para que se los depositara","2025-11-19 23:05:08",NULL
+"71","420.00","0",NULL,"5","1","TEMP","salida al estadio","2025-11-22 05:07:03","2025-11-22 19:42:18"
+"72","4100.00","0",NULL,"5","8","TEMP","Compra de tshirts ","2025-11-24 04:01:38","2025-11-24 04:01:50"
+"73","2000.00","0",NULL,"19","8","TEMP","Dinero para la semana","2025-11-24 04:02:31",NULL
+"74","5844.31","0",NULL,"2","11","TEMP","Pago de tarjeta BHD","2025-11-24 04:14:52","2025-11-24 04:15:31"
+"75","3600.00","0",NULL,"19","8","TEMP","Mesada Semanal","2025-11-30 21:45:42","2025-11-30 21:46:03"
+"76","2400.00","0",NULL,"19","12","TEMP","Debt payment to bebo's savings","2025-11-30 21:46:35","2025-11-30 21:48:43"
+"77","7000.00","0",NULL,"5","12","TEMP","Payment to Reynoso y Asociados Agencia de Empleo","2025-11-30 21:51:53",NULL
+"78","1502.25","0",NULL,"2","13","TEMP","water bill","2025-11-30 22:20:46","2026-02-13 17:55:24"
+"79","1084.00","0",NULL,"3","13","TEMP","Pago del telefono","2025-11-30 22:25:55","2025-11-30 22:26:09"
+"80","10507.91","0",NULL,"2","12","TEMP","Pago de Tarjeta de Credito","2025-11-30 22:27:53","2025-11-30 22:28:35"
+"81","5859.00","0",NULL,"5","12","TEMP","Money I owe Alice for amazon","2025-12-04 00:18:25",NULL
+"82","1000.00","0",NULL,"19","14","TEMP","Money took from ATM","2025-12-10 03:39:06",NULL
+"83","900.00","0",NULL,"5","14","TEMP","Money took from ATM","2025-12-10 03:39:53",NULL
+"84","2465.08","0",NULL,"2","11","TEMP","Angelito, compra de comida Ole  y Courier","2025-12-10 03:41:48",NULL
+"85","1400.00","0",NULL,"19","14","TEMP","Money took from Pupular ATM calle del Sol","2025-12-10 03:42:43",NULL
+"86","1255.80","0",NULL,"19","8","EXP_2025_12_00006","Comida y angelito, compra Ole","2025-12-12 04:03:43","2025-12-12 04:04:35"
+"87","7000.00","0",NULL,"5","12","EXP_2025_12_00007","Last payment to Reynoso y Asoc","2025-12-16 03:21:07",NULL
+"88","2465.17","0",NULL,"2","11","EXP_2025_12_00008","Pago de tarjeta de credito bhd","2025-12-19 12:13:34",NULL
+"89","304.00","0",NULL,"19","8","EXP_2025_12_00009","Compra de cantina de comida para el trabajo","2025-12-19 12:14:12","2025-12-19 12:14:49"
+"90","1502.25","0",NULL,"2","13","EXP_2025_12_00010","water bill","2025-12-19 12:17:31","2026-02-13 17:53:28"
+"91","4500.00","0",NULL,"5","12","EXP_2025_12_00011","Regalo de cumpleaños Mami, para pintura","2025-12-21 21:18:34",NULL
+"92","353.85","0",NULL,"19","8","EXP_2025_12_00012","Compra de bagels, rasuradoras, y chocholate","2025-12-21 21:22:25","2025-12-21 21:24:15"
+"93","117.48","0",NULL,"5","1","EXP_2025_12_00013","uber Alice","2025-12-21 21:24:05",NULL
+"94","902.91","0",NULL,"19","8","EXP_2025_12_00014","Compra Ole","2025-12-22 02:33:55",NULL
+"98","1562.34","0",NULL,"19","12","EXP_2025_12_00018","Pago de regalo de navidad para Alice","2025-12-23 03:49:26",NULL
+"99","147.00","0",NULL,"19","3","EXP_2025_12_00016","Compra de yougurt griego y mini chockies Ole","2025-12-28 03:29:14",NULL
+"100","350.00","1",NULL,NULL,"1","EXP_2025_12_00017","Ida y vuelta donde alice","2025-12-29 03:23:34",NULL
+"101","481.46","0",NULL,"2","10","EXP_2025_12_00018","Cheese sticks de getto","2025-12-29 03:29:17",NULL
+"102","105.00","1",NULL,NULL,"15","EXP_2025_12_00019","Conchos","2025-12-30 00:06:10","2025-12-30 00:10:01"
+"103","135.00","1",NULL,NULL,"8","EXP_2025_12_00020","Compra de wipes and 2 paquetes de halls, Jumbo","2025-12-30 00:54:03","2025-12-30 00:54:11"
+"104","200.00","1",NULL,NULL,"15","EXP_2025_12_00021","Motoconcho de la rotonda","2025-12-31 00:23:40",NULL
+"105","35.00","1",NULL,NULL,"15","EXP_2025_12_00022","carrito de la A","2025-12-31 00:24:19",NULL
+"106","90.00","1",NULL,NULL,"10","EXP_2025_12_00023","Mini sunday mcdonals","2025-12-31 15:01:16",NULL
+"107","250.00","1",NULL,NULL,"1","EXP_2025_12_00024","Uber de Agora a la casa","2025-12-31 18:49:56",NULL
+"109","1000.00","0",NULL,"5","10","EXP_2025_12_00026","Aporte de salida a agora para mami","2025-12-31 19:08:56",NULL
+"110","25.00","1",NULL,NULL,"17","EXP_2025_12_00026","LOAN_2025_12_00001","2025-12-31 20:37:03",NULL
+"111","95.00","1",NULL,NULL,"3","EXP_2026_01_00001","Lentejas para Alice","2026-01-01 21:15:53",NULL
+"112","1000.00","1",NULL,NULL,"18","EXP_2026_01_00002","Regalo a mamá Margo","2026-01-01 21:17:10",NULL
+"113","90.00","1",NULL,NULL,"3","EXP_2026_01_00003","Compra de toallas sanitarias Alice","2026-01-01 21:17:46",NULL
+"115","555.00","1",NULL,NULL,"3","EXP_2026_01_00005","Yoguen, cajita y paleta chococrema en heladaria gurabo para mi, Alice y Neno","2026-01-02 02:47:11",NULL
+"116","200.00","1",NULL,NULL,"1","EXP_2026_01_00006","para donde mama margo","2026-01-02 02:47:30",NULL
+"117","150.00","1",NULL,NULL,"1","EXP_2026_01_00007","De regreso a casa","2026-01-02 02:47:49",NULL
+"118","170.00","1",NULL,NULL,"1","EXP_2026_01_00008","motoconcho didi para llegar al trabajo","2026-01-02 23:51:32",NULL
+"119","35.00","1",NULL,NULL,"15","EXP_2026_01_00009","Concho de la A","2026-01-02 23:52:04",NULL
+"120","50.00","1",NULL,NULL,"3","EXP_2026_01_00010","Vaso de cafe","2026-01-02 23:53:16",NULL
+"122","65.00","0",NULL,"19","13","EXP_2026_01_00012","Cargo de tarjeta","2026-01-02 23:58:47",NULL
+"123","680.00","0",NULL,"19","8","EXP_2026_01_00012","Shampoo y Rince Silicon Mix el encanto","2026-01-03 00:05:21",NULL
+"124","135.00","1",NULL,NULL,"1","EXP_2026_01_00012","Moto uber para llegar al trabajo","2026-01-04 01:24:07",NULL
+"125","120.00","1",NULL,NULL,"3","EXP_2026_01_00013","Galleta chokie y mentas en el encanto","2026-01-04 01:24:37",NULL
+"126","300.00","0",NULL,"19","8","EXP_2026_01_00014","Peluqueria","2026-01-04 01:24:55",NULL
+"127","35.00","1",NULL,NULL,"8","EXP_2026_01_00015","Concho A","2026-01-04 01:31:53",NULL
+"128","200.00","1",NULL,NULL,"1","EXP_2026_01_00016","uber para ir a colinas","2026-01-05 14:15:44",NULL
+"129","285.00","1",NULL,NULL,"1","EXP_2026_01_00017","gelatina para el pelo, jumbo","2026-01-05 14:16:12",NULL
+"130","25.00","1",NULL,NULL,"1","EXP_2026_01_00018","parqueo colinas","2026-01-05 14:18:35",NULL
+"131","305.00","1",NULL,NULL,"1","EXP_2026_01_00019","poppy y chokie, nacional","2026-01-05 14:20:51",NULL
+"132","155.00","1",NULL,NULL,"1","EXP_2026_01_00020","uber para volver a casa","2026-01-05 14:21:07",NULL
+"133","75.00","1",NULL,NULL,"1","EXP_2026_01_00021","para ir donde alice","2026-01-05 19:45:07",NULL
+"134","175.00","1",NULL,NULL,"1","EXP_2026_01_00022","Go back home from Alice's","2026-01-06 04:12:32",NULL
+"135","70.00","1",NULL,NULL,"15","EXP_2026_01_00023","Concho de la A","2026-01-06 23:50:30",NULL
+"136","270.00","1",NULL,NULL,"8","EXP_2026_01_00024","Cornflakes, el encanto","2026-01-06 23:50:50",NULL
+"137","65.00","1",NULL,NULL,"3","EXP_2026_01_00025","Gatorade","2026-01-07 23:47:21",NULL
+"138","35.00","1",NULL,NULL,"15","EXP_2026_01_00026","Concho A","2026-01-07 23:48:01",NULL
+"139","724.64","0",NULL,"19","8","EXP_2026_01_00027","Compra de carnes y cantina de cristal Ole","2026-01-07 23:51:59",NULL
+"140","35.00","1",NULL,NULL,"15","EXP_2026_01_00028","Concho A","2026-01-09 00:14:33",NULL
+"142","135.00","1",NULL,NULL,"1","EXP_2026_01_00030","To get to job early","2026-01-10 19:46:22",NULL
+"143","360.00","0",NULL,"5","1","EXP_2026_01_00031","Cornflakes, halls and chockies, el encanto","2026-01-10 19:47:07",NULL
+"144","135.00","1",NULL,NULL,"1","EXP_2026_01_00032","To go Alice's","2026-01-11 17:19:19",NULL
+"145","150.00","1",NULL,NULL,"1","EXP_2026_01_00033","getting home from Alice's","2026-01-11 17:19:45",NULL
+"146","110.00","1",NULL,NULL,"1","EXP_2026_01_00034","For Alice to come home","2026-01-12 04:18:57",NULL
+"147","150.00","1",NULL,NULL,"1","EXP_2026_01_00035","For Alice to go to her home","2026-01-12 04:19:16",NULL
+"148","20.00","1",NULL,NULL,"8","EXP_2026_01_00036","Sobre de suavisante","2026-01-12 04:19:42",NULL
+"149","600.00","0",NULL,"19","1","EXP_2026_01_00037","Bank transfer to alice's accnt, for shopping at Ole","2026-01-12 04:20:40",NULL
+"150","100.00","1",NULL,NULL,"8","EXP_2026_01_00038","Chuleta to make alice dinner","2026-01-12 04:21:14",NULL
+"151","250.00","1",NULL,NULL,"8","EXP_2026_01_00039","Bagels","2026-01-12 04:23:23",NULL
+"152","110.00","1",NULL,NULL,"1","EXP_2026_01_00040","To get to job early","2026-01-13 03:46:02",NULL
+"153","35.00","1",NULL,NULL,"1","EXP_2026_01_00041","Concho A","2026-01-13 03:46:13",NULL
+"154","105.00","1",NULL,NULL,"15","EXP_2026_01_00042","3 concho A","2026-01-14 03:33:23",NULL
+"155","125.00","1",NULL,NULL,"3","EXP_2026_01_00043","Strawberries for alice","2026-01-14 03:33:47",NULL
+"156","85.00","1",NULL,NULL,"1","EXP_2026_01_00044","To get home from alice's","2026-01-14 03:34:25",NULL
+"157","70.00","1",NULL,NULL,"8","EXP_2026_01_00045","Botellon de agua","2026-01-14 03:34:42","2026-01-14 13:20:28"
+"158","70.00","1",NULL,NULL,"15","EXP_2026_01_00046","2 Concho A ","2026-01-14 15:30:57","2026-01-14 15:31:13"
+"159","70.00","1",NULL,NULL,"15","EXP_2026_01_00047","2 concho A","2026-01-16 03:43:57",NULL
+"160","360.00","1",NULL,NULL,"3","EXP_2026_01_00048","Cornflakes, halls and chockies, el encanto","2026-01-16 03:44:52",NULL
+"161","75.00","1",NULL,NULL,"8","EXP_2026_01_00049","Platano, suavisante y 2 huevos en  el colmado","2026-01-16 03:45:49",NULL
+"162","130.00","1",NULL,NULL,"1","EXP_2026_01_00050","to get to work early","2026-01-16 13:31:33",NULL
+"163","35.00","1",NULL,NULL,"15","EXP_2026_01_78122","Concho A","2026-01-17 03:51:51",NULL
+"164","80.00","1",NULL,NULL,"1","EXP_2026_01_69645","to get home from courier Extreme Paq","2026-01-17 03:52:14",NULL
+"165","790.00","0",NULL,"5","1","EXP_2026_01_27564","Courier payment","2026-01-17 03:52:50",NULL
+"166","130.00","1",NULL,NULL,"1","EXP_2026_01_88643","to get job early","2026-01-17 13:22:45",NULL
+"167","300.00","0",NULL,"19","1","EXP_2026_01_88067","Barber shop","2026-01-18 16:13:03",NULL
+"168","1125.00","0","4",NULL,"19","EXP_2026_01_53742","movies, las colinas","2026-01-18 16:27:12","2026-01-18 16:27:23"
+"169","250.00","1",NULL,NULL,"1","EXP_2026_01_16283","Going to and coming back from Alice's","2026-01-18 16:31:45",NULL
+"170","884.11","1",NULL,NULL,"8","EXP_2026_01_75391","Compra Ole","2026-01-19 14:49:42",NULL
+"171","250.00","1",NULL,NULL,"1","EXP_2026_01_99464","to go and come back from alice's","2026-01-19 14:50:11",NULL
+"172","280.00","1",NULL,NULL,"8","EXP_2026_01_19931","Cornflakes and halls, el encanto","2026-01-19 23:25:08",NULL
+"173","35.00","1",NULL,NULL,"15","EXP_2026_01_61303","Concho A","2026-01-19 23:25:39",NULL
+"174","1502.25","0",NULL,"2","13","EXP_2026_01_85941","water bill","2026-01-20 00:42:55","2026-02-13 17:54:04"
+"175","1945.00","0",NULL,"19","20","EXP_2026_01_66146","Shoes and tie, Ole","2026-01-21 01:21:16",NULL
+"176","100.00","1",NULL,NULL,"1","EXP_2026_01_49854","to go to pucmm to get the graduation clothes","2026-01-21 01:22:16",NULL
+"177","156.10","0",NULL,"2","1","EXP_2026_01_25982","coming back from pucmm","2026-01-21 01:22:36",NULL
+"178","205.00","1",NULL,NULL,"1","EXP_2026_01_64063","for alice to come from and get to her house","2026-01-22 04:15:46",NULL
+"179","95.00","1",NULL,NULL,"1","EXP_2026_01_04613","Watermelon, Ole","2026-01-22 04:16:02",NULL
+"180","250.00","1",NULL,NULL,"8","EXP_2026_01_10799","Chuleta at colmado","2026-01-22 04:16:26",NULL
+"181","70.00","1",NULL,NULL,"15","EXP_2026_01_41929","2 concho A","2026-01-23 00:04:00",NULL
+"182","118.95","0",NULL,"19","8","EXP_2026_01_69659","Peanut butter, Jumbo","2026-01-23 00:05:12",NULL
+"186","1629.00","0",NULL,"19","8","EXP_2026_01_53172","Essential stuff, Ole","2026-01-24 03:30:06","2026-01-24 12:36:46"
+"187","110.00","1",NULL,NULL,"1","EXP_2026_01_82244","to get work early","2026-01-24 12:36:00",NULL
+"188","35.00","1",NULL,NULL,"1","EXP_2026_01_47982","friday 23th, concho A","2026-01-24 12:36:29",NULL
+"189","100.00","1",NULL,NULL,"1","EXP_2026_01_06953","getting to Agora to take moca's bus","2026-01-25 19:14:51",NULL
+"190","200.00","1",NULL,NULL,"15","EXP_2026_01_17121","Moca bus (100 each trip to go and come back)","2026-01-25 19:15:30",NULL
+"191","1200.00","0",NULL,"5","21","EXP_2026_01_64951","Dentist","2026-01-25 19:17:21",NULL
+"192","175.00","1",NULL,NULL,"8","EXP_2026_01_50483","Bagels, jumbo, moca","2026-01-25 19:17:54",NULL
+"193","300.00","1",NULL,NULL,"15","EXP_2026_01_62631","Motoconcho to get from mom's house to moca","2026-01-25 19:18:33",NULL
+"194","35.00","1",NULL,NULL,"15","EXP_2026_01_92621","Concho A","2026-01-25 19:18:50",NULL
+"195","50.00","1",NULL,NULL,"1","EXP_2026_01_55926","To get home from La Rotonda","2026-01-25 19:19:33",NULL
+"196","220.00","1",NULL,NULL,"1","EXP_2026_01_45298","Going to and coming back from Alice's","2026-01-26 16:59:50",NULL
+"197","60.00","1",NULL,NULL,"1","EXP_2026_01_70309","Didi moto to go to Alice's, sunday 26th","2026-01-27 23:57:00",NULL
+"198","120.00","1",NULL,NULL,"1","EXP_2026_01_08976","coming back from alice's","2026-01-27 23:57:40",NULL
+"199","120.00","1",NULL,NULL,"3","EXP_2026_01_91273","platanos maduros","2026-01-27 23:57:56",NULL
+"200","319.00","1",NULL,NULL,"3","EXP_2026_01_17878","Oles shopping","2026-01-27 23:59:02","2026-01-27 23:59:18"
+"201","295.00","1",NULL,NULL,"8","EXP_2026_01_23069","Cornflakes and halls, el encanto","2026-01-28 00:00:22",NULL
+"202","75.00","1",NULL,NULL,"3","EXP_2026_01_57800","Coffe","2026-01-28 00:00:45",NULL
+"203","35.00","1",NULL,NULL,"15","EXP_2026_01_40320","Concho A","2026-01-28 00:01:06","2026-01-28 00:01:15"
+"204","140.00","1",NULL,NULL,"15","EXP_2026_01_28479","To get to work early","2026-01-28 18:41:19",NULL
+"205","137.82","0","4",NULL,"1","EXP_2026_01_70981","Alice used the cc to pay for this ride","2026-01-28 18:46:27",NULL
+"206","488.41","0","4",NULL,"13","EXP_2026_01_64099","Netflix","2026-01-28 18:47:33",NULL
+"207","395.00","0","4",NULL,"13","EXP_2026_01_11395","Membership uber","2026-01-28 18:48:47",NULL
+"208","1075.00","0","4",NULL,"13","EXP_2026_01_11139","Claro phone bill","2026-01-28 18:49:34","2026-04-22 15:29:03"
+"209","35.00","1",NULL,NULL,"15","EXP_2026_01_99827","Concho A","2026-01-29 16:58:26",NULL
+"210","35.00","1",NULL,NULL,"15","EXP_2026_01_57215","Concho A","2026-01-29 16:58:39","2026-01-29 16:58:46"
+"211","35.00","1",NULL,NULL,"15","EXP_2026_02_16534","Concho A","2026-01-31 22:22:41",NULL
+"212","220.00","1",NULL,NULL,"8","EXP_2026_02_92181","Colmado, chuleta y 2 platanos maduros","2026-01-31 22:23:14",NULL
+"213","300.00","1",NULL,NULL,"8","EXP_2026_02_28300","Dry cleaning for the jacket suit","2026-01-31 22:23:46",NULL
+"214","400.00","1",NULL,NULL,"8","EXP_2026_02_13658","Barber shop","2026-01-31 22:24:12",NULL
+"215","155.00","1",NULL,NULL,"1","EXP_2026_02_59087","getting to Agora","2026-01-31 22:24:54",NULL
+"216","100.00","1",NULL,NULL,"1","EXP_2026_02_55106","Getting to pucmm","2026-01-31 22:25:38",NULL
+"217","50.00","1",NULL,NULL,"1","EXP_2026_02_94880","from agora to centro medico cibao","2026-01-31 22:26:05",NULL
+"218","150.00","1",NULL,NULL,"1","EXP_2026_02_36273","from centro medico cibao to home","2026-01-31 22:26:58",NULL
+"219","250.00","1",NULL,NULL,"1","EXP_2026_02_31726","from home to pucmm","2026-01-31 22:27:29","2026-02-01 22:27:44"
+"220","300.00","1",NULL,NULL,"1","EXP_2026_02_45067","lost item: liston de graduación ","2026-01-31 22:28:29",NULL
+"221","150.00","1",NULL,NULL,"1","EXP_2026_02_22468","from Alice's to home","2026-01-31 22:28:55",NULL
+"222","150.00","1",NULL,NULL,"1","EXP_2026_02_73616","Getting to Alice's","2026-02-01 22:55:52",NULL
+"223","469.32","0",NULL,"19","8","EXP_2026_02_75772","meat, hearshey's and greek yougurt at Ole","2026-02-01 23:12:58",NULL
+"224","201.13","1",NULL,NULL,"1","EXP_2026_02_73660","Getting back from Alice's","2026-02-02 20:02:54",NULL
+"225","35.00","1",NULL,NULL,"15","EXP_2026_02_26166","Concho A","2026-02-02 20:03:21",NULL
+"226","295.00","1",NULL,NULL,"1","EXP_2026_02_05897","halls and conrflakes, at El Encanto","2026-02-03 16:27:53",NULL
+"227","35.00","1",NULL,NULL,"15","EXP_2026_02_18399","concho A","2026-02-03 16:28:23",NULL
+"228","35.00","1",NULL,NULL,"15","EXP_2026_02_26624","Concho A","2026-02-04 13:57:00","2026-02-07 00:58:35"
+"229","175.00","1",NULL,NULL,"1","EXP_2026_02_08420","Going to and comming back from pucmm","2026-02-04 21:15:19",NULL
+"230","35.00","1",NULL,NULL,"15","EXP_2026_02_50695","Concho A","2026-02-05 01:27:29",NULL
+"231","401.98","0",NULL,"19","8","EXP_2026_02_74952","2 pounds of meat","2026-02-05 01:28:03",NULL
+"232","211.00","1",NULL,NULL,"8","EXP_2026_02_05584","Bagels and bannanas, Agora Jumbo","2026-02-05 16:34:38","2026-02-05 16:34:49"
+"233","35.00","1",NULL,NULL,"15","EXP_2026_02_00600","Concho A","2026-02-05 23:29:39",NULL
+"234","70.00","1",NULL,NULL,"1","EXP_2026_02_82916","2 concho A","2026-02-06 23:41:52",NULL
+"235","130.00","1",NULL,NULL,"8","EXP_2026_02_49065","platanos maduros","2026-02-07 00:01:50",NULL
+"236","150.00","1",NULL,NULL,"8","EXP_2026_02_73639","2 botellones de agua","2026-02-07 21:53:21",NULL
+"237","110.00","1",NULL,NULL,"1","EXP_2026_02_79772","To get to job early","2026-02-07 21:53:33",NULL
+"238","35.00","1",NULL,NULL,"1","EXP_2026_02_77700","Concho A","2026-02-07 21:53:46",NULL
+"239","437.95","0",NULL,"19","8","EXP_2026_02_29495","2 pounds of chicken meat, at El encanto","2026-02-07 21:54:31",NULL
+"240","40.00","1",NULL,NULL,"3","EXP_2026_02_13059","colmado, una cebolla y 2 guineos","2026-02-07 21:55:07",NULL
+"244","1550.00","0",NULL,"19","18","EXP_2026_02_35490","1st payment for flowers","2026-02-09 03:51:20","2026-02-15 15:55:24"
+"245","230.00","1",NULL,NULL,"1","EXP_2026_02_86918","getting to and comming back from merca jumbo","2026-02-09 03:53:31",NULL
+"246","325.00","1",NULL,NULL,"8","EXP_2026_02_29544","Merca jumbo","2026-02-09 03:54:39",NULL
+"247","325.00","1",NULL,NULL,"8","EXP_2026_02_31283","meat at Ole","2026-02-09 03:56:13",NULL
+"248","351.84","0",NULL,"3","13","EXP_2026_02_04561","Youtube Primium","2026-02-09 04:00:35",NULL
+"249","50.00","1",NULL,NULL,"1","EXP_2026_02_70355","moto uber to get home from la rotonda","2026-02-10 00:00:40",NULL
+"250","35.00","1",NULL,NULL,"15","EXP_2026_02_86136","Concho A","2026-02-10 00:00:53",NULL
+"251","35.00","1",NULL,NULL,"15","EXP_2026_02_53866","Concho A","2026-02-11 03:27:08","2026-02-11 03:27:50"
+"252","125.00","1",NULL,NULL,"8","EXP_2026_02_67558","Colmado, platanos y un jabon de fregar","2026-02-11 03:27:45",NULL
+"253","35.00","1",NULL,NULL,"15","EXP_2026_02_62498","Concho A","2026-02-12 00:07:03",NULL
+"254","50.00","1",NULL,NULL,"1","EXP_2026_02_54336","From la rotonda to home","2026-02-12 00:07:20",NULL
+"255","155.00","1",NULL,NULL,"8","EXP_2026_02_77487","Platanos maduros y afeitadora","2026-02-13 17:22:21",NULL
+"256","1502.25","0",NULL,"2","13","EXP_2026_02_33195","water bill","2026-02-13 17:54:49",NULL
+"257","468.40","0","4",NULL,"10","EXP_2026_02_24612","Pizza for valetine's dinner","2026-02-15 15:53:08",NULL
+"258","250.00","1",NULL,NULL,"1","EXP_2026_02_58292","Getting to Alice's","2026-02-15 15:53:24",NULL
+"259","35.00","1",NULL,NULL,"15","EXP_2026_02_38499","Concho A","2026-02-15 15:53:42",NULL
+"260","65.00","1",NULL,NULL,"1","EXP_2026_02_84490","getting home from Alice's","2026-02-15 15:54:01",NULL
+"261","1550.00","0",NULL,"19","18","EXP_2026_02_13412","2nd payment for flowers","2026-02-15 15:56:04",NULL
+"262","170.00","1",NULL,NULL,"1","EXP_2026_02_72423","getting home from Alice's","2026-02-15 17:03:55",NULL
+"263","1188.26","0",NULL,"19","8","EXP_2026_02_36795","Compra Ole","2026-02-15 17:13:11",NULL
+"264","335.00","1",NULL,NULL,"8","EXP_2026_02_76965","meat at Ole","2026-02-15 18:39:16",NULL
+"265","1765.00","0",NULL,"2","19","EXP_2026_02_28931","My half for dinner with Alice, valentine's day","2026-02-16 23:54:32",NULL
+"266","150.00","1",NULL,NULL,"1","EXP_2026_02_72689","2 botellones de agua","2026-02-16 23:56:17",NULL
+"267","35.00","1",NULL,NULL,"15","EXP_2026_02_74597","Concho A","2026-02-16 23:56:28",NULL
+"268","65.00","1",NULL,NULL,"3","EXP_2026_02_63129","Galletas chockies","2026-02-16 23:56:47",NULL
+"269","100.00","1",NULL,NULL,"18","EXP_2026_02_93694","Margo asked for 100 pesoss","2026-02-17 20:50:17","2026-02-17 21:25:32"
+"270","35.00","1",NULL,NULL,"15","EXP_2026_02_27025","Concho A","2026-02-18 00:37:12",NULL
+"271","100.00","1",NULL,NULL,"19","EXP_2026_02_88814","Tip for waitress, bendito café","2026-02-19 03:44:04",NULL
+"272","35.00","1",NULL,NULL,"15","EXP_2026_02_73165","Concho A","2026-02-19 03:44:39",NULL
+"273","220.00","1",NULL,NULL,"1","EXP_2026_02_80442","Going to and comming back from Alices","2026-02-20 13:15:16",NULL
+"274","1084.00","1",NULL,NULL,"13","EXP_2026_02_88947","Claro phone bill","2026-02-20 13:15:49","2026-02-20 13:16:23"
+"275","35.00","1",NULL,NULL,"15","EXP_2026_02_32851","Concho A","2026-02-21 00:32:54",NULL
+"276","100.00","1",NULL,NULL,"1","EXP_2026_02_56184","Getting job early","2026-02-21 15:13:51",NULL
+"277","70.00","1",NULL,NULL,"15","EXP_2026_02_21207","Concho A","2026-02-21 15:14:04","2026-02-21 15:14:12"
+"278","1155.00","1",NULL,NULL,"8","EXP_2026_02_79146","Shopping Ole","2026-02-22 03:04:17",NULL
+"279","379.00","1",NULL,NULL,"1","EXP_2026_02_51599","Arándanos y queso crema, merca jumbo","2026-02-22 03:05:06",NULL
+"280","305.00","1",NULL,NULL,"13","EXP_2026_02_82740","courier for nautica shoes","2026-02-22 03:05:37",NULL
+"281","65.00","1",NULL,NULL,"1","EXP_2026_02_82288","Getting home from courier","2026-02-22 03:05:53",NULL
+"282","97.00","1",NULL,NULL,"3","EXP_2026_02_71295","Tuna for Alice, at Ole","2026-02-23 03:55:23",NULL
+"283","250.00","1",NULL,NULL,"1","EXP_2026_02_89735","Getting to and coming from Alice's","2026-02-23 03:57:04",NULL
+"284","35.00","1",NULL,NULL,"15","EXP_2026_02_69025","Concho A","2026-02-23 21:45:41",NULL
+"285","120.00","0","4",NULL,"8","EXP_2026_02_89207","Perchas, El encanto","2026-02-24 16:26:22",NULL
+"286","35.00","1",NULL,NULL,"15","EXP_2026_02_10356","Concho A","2026-02-25 13:31:45",NULL
+"287","35.00","1",NULL,NULL,"15","EXP_2026_02_78358","Concho A","2026-02-26 16:45:43",NULL
+"288","35.00","1",NULL,NULL,"15","EXP_2026_02_58819","Concho A","2026-02-27 00:39:14",NULL
+"289","135.00","1",NULL,NULL,"1","EXP_2026_02_49302","getting to Alices grandma","2026-02-27 23:57:43","2026-02-27 23:57:57"
+"290","140.00","1",NULL,NULL,"8","EXP_2026_02_02838","Botellones de agua","2026-02-27 23:58:33",NULL
+"291","135.00","1",NULL,NULL,"1","EXP_2026_02_45664","For Alice getting to her home","2026-02-28 14:58:28",NULL
+"292","405.00","1",NULL,NULL,"8","EXP_2026_02_53666","Shopping at Bravo","2026-02-28 14:58:45",NULL
+"293","200.00","1",NULL,NULL,"8","EXP_2026_02_83436","chuleta ","2026-02-28 14:59:57",NULL
+"294","120.00","1",NULL,NULL,"1","EXP_2026_02_59474","getting job early","2026-02-28 15:00:15",NULL
+"295","240.00","0",NULL,"19","3","EXP_2026_03_24232","Pepperone and eggs, Jumbo Agora","2026-03-01 02:15:49",NULL
+"296","787.20","0","4",NULL,"19","EXP_2026_03_50152","Date at Starbucks","2026-03-01 02:17:47",NULL
+"297","9500.00","0",NULL,"5","18","EXP_2026_03_42257","Buying Pixel 7","2026-03-01 13:37:13",NULL
+"298","305.00","1",NULL,NULL,"1","EXP_2026_03_73357","Getting to and coming back from Alice's ","2026-03-01 13:38:23",NULL
+"299","310.00","1",NULL,NULL,"1","EXP_2026_03_03468","Getting to and coming back from date at Agora","2026-03-01 13:39:25",NULL
+"300","75.00","1",NULL,NULL,"1","EXP_2026_03_26399","Getting to Alice's","2026-03-01 20:40:13",NULL
+"301","75.00","1",NULL,NULL,"3","EXP_2026_03_98833","Remolacha","2026-03-01 20:43:17","2026-03-04 16:34:23"
+"302","830.00","1",NULL,NULL,"8","EXP_2026_03_14834","Shopping at Ole","2026-03-01 20:44:34","2026-03-04 16:34:07"
+"303","125.00","1",NULL,NULL,"1","EXP_2026_03_10105","Comming back from Alice's, Sunday night.","2026-03-02 13:35:06",NULL
+"304","35.00","1",NULL,NULL,"15","EXP_2026_03_77775","Concho A, from march 3rd","2026-03-03 19:54:51","2026-03-04 16:33:55"
+"305","35.00","1",NULL,NULL,"15","EXP_2026_03_86390","Concho A","2026-03-04 16:33:44",NULL
+"306","395.00","0","4",NULL,"13","EXP_2026_03_82895","Uber One","2026-03-04 16:35:36",NULL
+"307","331.49","0",NULL,"3","13","EXP_2026_03_40717","Youtube Primium","2026-03-04 16:38:17",NULL
+"308","45.00","1",NULL,NULL,"3","EXP_2026_03_00558","Chocolate ","2026-03-04 16:38:34",NULL
+"309","90.00","1",NULL,NULL,"3","EXP_2026_03_08925","Chockies and halls, el encanto","2026-03-05 13:20:05",NULL
+"310","35.00","1",NULL,NULL,"15","EXP_2026_03_55981","Concho A","2026-03-05 13:20:20",NULL
+"311","630.00","0",NULL,"5","18","EXP_2026_03_46771","Courier for backpack Alejandro","2026-03-05 13:21:40",NULL
+"312","50.00","1",NULL,NULL,"18","EXP_2026_03_74431","Margo asked me for 50 pesos","2026-03-05 13:29:30",NULL
+"313","605.96","0",NULL,"19","8","EXP_2026_03_62957","Shopping at Ole","2026-03-07 02:27:50",NULL
+"314","70.00","1",NULL,NULL,"15","EXP_2026_03_75956","Conchos A","2026-03-07 02:28:01","2026-03-07 13:17:51"
+"315","125.00","1",NULL,NULL,"3","EXP_2026_03_98541","Chokies and Malta india","2026-03-07 02:28:28",NULL
+"316","280.00","0",NULL,"19","8","EXP_2026_03_83200","Conditioner Silicon Mix","2026-03-07 13:15:30",NULL
+"317","130.00","1",NULL,NULL,"1","EXP_2026_03_36816","getting to work early","2026-03-07 13:15:52",NULL
+"318","200.00","1",NULL,NULL,"8","EXP_2026_03_62057","Shopping at Ole, apple and platanos maduros","2026-03-08 00:26:17",NULL
+"319","300.00","1",NULL,NULL,"8","EXP_2026_03_54043","Shopping at jumbo, chorizo and bagels","2026-03-08 00:26:39",NULL
+"320","175.00","1",NULL,NULL,"1","EXP_2026_03_96117","Going to and coming back from Alice's","2026-03-08 16:26:15",NULL
+"321","150.00","1",NULL,NULL,"1","EXP_2026_03_65463","For Alice to come home","2026-03-09 03:53:22",NULL
+"322","35.00","1",NULL,NULL,"15","EXP_2026_03_89392","Concho A","2026-03-09 18:52:44",NULL
+"323","320.00","0","4",NULL,"19","EXP_2026_03_73773","Helados bon","2026-03-09 18:53:26",NULL
+"324","165.00","1",NULL,NULL,"1","EXP_2026_03_67458","Getting home from work","2026-03-09 23:48:01",NULL
+"325","70.00","1",NULL,NULL,"15","EXP_2026_03_28717","Concho A (From tuesday to wednesday)","2026-03-12 13:37:55","2026-03-12 16:21:30"
+"326","435.00","1",NULL,NULL,"8","EXP_2026_03_42728","2 pounds of chicken meat, El encanto","2026-03-12 13:38:19",NULL
+"327","35.00","1",NULL,NULL,"15","EXP_2026_03_56378","Concho A","2026-03-13 16:41:44",NULL
+"328","35.00","1",NULL,NULL,"15","EXP_2026_03_98130","Concho A","2026-03-14 14:02:22",NULL
+"329","260.00","0",NULL,"19","8","EXP_2026_03_55003","Gelatina","2026-03-14 16:47:01",NULL
+"331","80.00","1",NULL,NULL,"1","EXP_2026_03_33204","Getting to bella terra for catching moca's bus","2026-03-14 21:35:42",NULL
+"332","150.00","1",NULL,NULL,"15","EXP_2026_03_54751","Getting to Moca","2026-03-14 21:36:01",NULL
+"333","1084.00","0","4",NULL,"13","EXP_2026_03_53924","Claro phone bill","2026-03-15 14:50:35","2026-04-22 15:29:13"
+"334","189.14","0",NULL,"3","13","EXP_2026_03_32214","VPS Service Linux","2026-03-15 14:57:05",NULL
+"335","400.00","1",NULL,NULL,"13","EXP_2026_03_23403","Barber Shop","2026-03-15 14:58:55",NULL
+"336","375.00","1",NULL,NULL,"1","EXP_2026_03_20685","For Alice comming from and getting to her home","2026-03-16 13:09:04",NULL
+"337","240.84","0","4",NULL,"3","EXP_2026_03_19633","Shopping at Ole","2026-03-16 13:12:28",NULL
+"338","35.00","1",NULL,NULL,"15","EXP_2026_03_57049","Concho A","2026-03-17 18:24:17",NULL
+"339","35.00","1",NULL,NULL,"15","EXP_2026_03_73198","Concho A","2026-03-18 14:11:18",NULL
+"340","465.00","1",NULL,NULL,"1","EXP_2026_03_42075","Shopping at Ole","2026-03-18 14:12:12","2026-03-18 21:42:59"
+"342","35.00","1",NULL,NULL,"15","EXP_2026_03_61532","Concho A","2026-03-18 23:59:51",NULL
+"343","342.00","1",NULL,NULL,"8","EXP_2026_03_21939","Shopping at El Encanto","2026-03-19 00:00:36",NULL
+"344","100.00","1",NULL,NULL,"3","EXP_2026_03_81703","Chokies and bananas","2026-03-20 00:09:25",NULL
+"345","50.00","1",NULL,NULL,"1","EXP_2026_03_58629","platanos maduros","2026-03-20 14:29:24",NULL
+"346","412.41","0",NULL,"5","8","EXP_2026_03_29104","Domain tavarlabs.com","2026-03-21 00:26:32","2026-03-21 00:27:05"
+"347","345.00","0","4",NULL,"8","EXP_2026_03_68285","Regleta ","2026-03-21 00:26:56",NULL
+"348","100.00","1",NULL,NULL,"1","EXP_2026_03_93249","getting job early","2026-03-21 14:29:18",NULL
+"349","299.00","0","4",NULL,"8","EXP_2026_03_22162","Bagels and chorizo, jumbo","2026-03-21 14:33:10",NULL
+"350","60.00","1",NULL,NULL,"1","EXP_2026_03_74959","getting home from la rotonada","2026-03-21 16:31:51",NULL
+"351","35.00","1",NULL,NULL,"15","EXP_2026_03_63400","Concho A","2026-03-21 16:32:04",NULL
+"352","35.00","1",NULL,NULL,"15","EXP_2026_03_31957","Concho A","2026-03-22 00:00:01",NULL
+"353","300.00","1",NULL,NULL,"1","EXP_2026_03_87243","Getting to and Comming back Alice's","2026-03-22 00:00:12","2026-03-23 00:27:51"
+"354","1000.00","1",NULL,NULL,"18","EXP_2026_03_03424","flowers","2026-03-22 00:00:23","2026-04-18 15:46:25"
+"355","433.99","0","4",NULL,"13","EXP_2026_03_65245","Netflix","2026-03-23 00:30:46",NULL
+"356","130.00","1",NULL,NULL,"3","EXP_2026_03_37937","Ice cream","2026-03-23 00:31:31",NULL
+"357","746.00","1",NULL,NULL,"8","EXP_2026_03_59189","Shopping at Ole","2026-03-23 00:31:51",NULL
+"358","50.00","1",NULL,NULL,"8","EXP_2026_03_88583","Razor ","2026-03-23 15:21:13",NULL
+"359","540.00","1",NULL,NULL,"8","EXP_2026_03_24179","Usb driver 64gb","2026-03-24 02:57:31",NULL
+"360","35.00","1",NULL,NULL,"15","EXP_2026_03_55369","Concho A","2026-03-24 02:57:47",NULL
+"361","35.00","1",NULL,NULL,"15","EXP_2026_03_80521","Concho A","2026-03-24 13:38:06",NULL
+"362","50.00","1",NULL,NULL,"1","EXP_2026_03_43637","getting home from la rotonada","2026-03-24 13:38:31",NULL
+"363","405.00","0",NULL,"19","1","EXP_2026_03_16519","chokies and hair conditioner ","2026-03-25 23:03:11",NULL
+"364","35.00","1",NULL,NULL,"1","EXP_2026_03_86173","Concho A","2026-03-25 23:03:35",NULL
+"365","470.00","1",NULL,NULL,"8","EXP_2026_03_41262","Chicken meat, dog food, at Ole","2026-03-27 13:58:00",NULL
+"366","35.00","1",NULL,NULL,"15","EXP_2026_03_43204","Concho A","2026-03-27 13:58:29",NULL
+"367","50.00","1",NULL,NULL,"3","EXP_2026_03_62569","apple juice","2026-03-27 13:58:47","2026-03-27 13:58:53"
+"368","70.00","1",NULL,NULL,"15","EXP_2026_03_53035","2 Concho A","2026-03-28 13:13:51",NULL
+"369","150.00","1",NULL,NULL,"1","EXP_2026_03_95192","getting job early","2026-03-28 13:14:02",NULL
+"370","12.00","0","4",NULL,"1","EXP_2026_03_10587","Cancellation fee","2026-03-28 13:14:13","2026-03-28 13:14:23"
+"371","350.00","0","4",NULL,"3","EXP_2026_03_39084","Ice cream for Alice","2026-03-28 23:11:49",NULL
+"372","370.00","1",NULL,NULL,"1","EXP_2026_03_74540","Ubers for Alice on Saturday","2026-03-29 21:37:21",NULL
+"373","150.00","1",NULL,NULL,"1","EXP_2026_03_82160","Botellon de agua","2026-03-29 21:37:37",NULL
+"374","175.00","1",NULL,NULL,"1","EXP_2026_03_42752","Platanos","2026-03-29 21:37:52",NULL
+"375","125.00","1",NULL,NULL,"1","EXP_2026_03_30835","Getting to Alice's","2026-03-29 21:38:19",NULL
+"376","791.00","1",NULL,NULL,"8","EXP_2026_03_35609","Shopping at Ole","2026-03-29 21:39:32",NULL
+"377","200.00","1",NULL,NULL,"1","EXP_2026_03_14796","Comming back from Alice's, Sunday night.","2026-03-30 14:45:46",NULL
+"378","200.00","1",NULL,NULL,"8","EXP_2026_03_57046","Gelatina pelo","2026-03-30 14:46:20","2026-03-30 14:46:27"
+"379","470.00","0",NULL,"19","18","EXP_2026_03_16695","Alice's skin care cream","2026-03-30 14:47:31",NULL
+"380","15.00","1",NULL,NULL,"3","EXP_2026_03_23616","bannanas for lunch","2026-03-30 18:42:19",NULL
+"381","1500.00","0",NULL,"19","25","EXP_2026_03_19449","bebo's savings","2026-03-30 20:37:04","2026-03-30 20:37:09"
+"382","70.00","1",NULL,NULL,"15","EXP_2026_03_77366","Concho A, monday and Tuesday","2026-03-30 23:16:51","2026-04-01 13:05:58"
+"383","115.00","1",NULL,NULL,"1","EXP_2026_04_34198","getting job early, wednesday 1st ","2026-04-03 17:54:11",NULL
+"384","220.00","1",NULL,NULL,"3","EXP_2026_04_20028","Quaker, chokies, razor","2026-04-03 17:55:35",NULL
+"385","105.00","1",NULL,NULL,"15","EXP_2026_04_29802","Concho A, thursday and wednesday","2026-04-03 17:56:15",NULL
+"386","395.00","0","4",NULL,"13","EXP_2026_04_91174","Uber one","2026-04-03 17:57:18",NULL
+"387","225.00","1",NULL,NULL,"1","EXP_2026_04_74913","Getting and comming back from Alice's","2026-04-04 17:02:38",NULL
+"388","185.00","1",NULL,NULL,"1","EXP_2026_04_74695","Getting to moca","2026-04-04 17:02:55",NULL
+"389","400.00","0",NULL,"19","8","EXP_2026_04_05896","Barber shop","2026-04-04 17:06:37",NULL
+"390","339.29","0",NULL,"3","13","EXP_2026_04_58112","Youtube Primium","2026-04-04 17:07:55",NULL
+"391","682.53","1",NULL,NULL,"8","EXP_2026_04_62461","Shopping at Ole","2026-04-05 14:31:27",NULL
+"392","300.00","1",NULL,NULL,"1","EXP_2026_04_56903","Going to and coming back from Alice's ","2026-04-06 02:28:49",NULL
+"393","139.50","0",NULL,"2","1","EXP_2026_04_27774","Uber I didn't know it charged me from my debit card ","2026-04-06 02:29:40",NULL
+"394","261.20","0",NULL,"2","10","EXP_2026_04_99979","Getto Pizza","2026-04-06 02:31:31","2026-04-06 02:31:40"
+"395","70.00","1",NULL,NULL,"15","EXP_2026_04_70979","2 Concho A, Monday and Tuesday","2026-04-07 18:10:30",NULL
+"396","90.00","1",NULL,NULL,"8","EXP_2026_04_35205","platanos maduros","2026-04-08 13:11:25",NULL
+"397","50.00","1",NULL,NULL,"3","EXP_2026_04_73802","Quaker","2026-04-08 13:28:08",NULL
+"398","35.00","1",NULL,NULL,"15","EXP_2026_04_31675","Concho A","2026-04-09 15:22:34",NULL
+"399","485.00","1",NULL,NULL,"3","EXP_2026_04_49888","Chicken meat, chokies, El Encanto","2026-04-09 15:23:12","2026-04-10 13:06:37"
+"400","590.00","0","4",NULL,"10","EXP_2026_04_25206","KFC due to I couldnt bring food","2026-04-09 20:01:39",NULL
+"401","35.00","1",NULL,NULL,"15","EXP_2026_04_95333","Concho A","2026-04-10 13:06:16","2026-04-11 13:37:28"
+"402","50.00","1",NULL,NULL,"3","EXP_2026_04_38894","Galleta Quaker ","2026-04-10 13:06:52","2026-04-11 13:37:21"
+"403","55.00","1",NULL,NULL,"3","EXP_2026_04_48242","Mini Chokies","2026-04-10 21:33:32",NULL
+"404","70.00","1",NULL,NULL,"15","EXP_2026_04_19061","2 Concho A, Friday Afternoon and Saturday Morning ","2026-04-11 13:37:03","2026-04-11 13:37:40"
+"405","50.00","1",NULL,NULL,"3","EXP_2026_04_87368","Galleta Quaker","2026-04-11 13:38:26",NULL
+"406","880.84","0","4",NULL,"8","EXP_2026_04_97198","Shopping at Ole","2026-04-11 21:48:52",NULL
+"407","658.00","0","4",NULL,"18","EXP_2026_04_18440","Rony's baby's sex revelatation gift","2026-04-11 21:49:26",NULL
+"408","419.95","0","4",NULL,"8","EXP_2026_04_13109","Jergens cream, soxs","2026-04-11 21:52:02","2026-04-11 21:52:20"
+"409","135.00","1",NULL,NULL,"1","EXP_2026_04_65363","Getting to Alice's","2026-04-13 14:29:48",NULL
+"410","200.00","1",NULL,NULL,"1","EXP_2026_04_37073","Getting to Rony's baby's sex revelation","2026-04-13 14:30:41",NULL
+"411","235.00","1",NULL,NULL,"1","EXP_2026_04_08630","Comming back from Rony's baby's sex revelation","2026-04-13 14:31:11",NULL
+"412","150.00","1",NULL,NULL,"1","EXP_2026_04_86436","getting home from Alice's","2026-04-13 14:31:43",NULL
+"413","120.00","1",NULL,NULL,"1","EXP_2026_04_90585","getting job early","2026-04-13 14:31:54",NULL
+"414","95.00","1",NULL,NULL,"1","EXP_2026_04_90541","Quaker and Rocky ","2026-04-13 14:32:35",NULL
+"415","182.68","0",NULL,"3","13","EXP_2026_04_11581","vps","2026-04-13 14:44:18","2026-04-13 14:44:40"
+"416","35.00","1",NULL,NULL,"15","EXP_2026_04_52509","Concho A, monday","2026-04-14 15:00:29",NULL
+"417","45.00","1",NULL,NULL,"3","EXP_2026_04_64437","Milk chocolate","2026-04-14 19:48:05",NULL
+"418","70.00","1",NULL,NULL,"15","EXP_2026_04_12470","2 Concho A, Tuesday Afternoon and Wednesday morning","2026-04-15 13:48:52",NULL
+"419","50.00","1",NULL,NULL,"18","EXP_2026_04_68784","Birthday collection","2026-04-15 13:49:04",NULL
+"420","50.00","1",NULL,NULL,"3","EXP_2026_04_95062","Quaker","2026-04-15 13:49:18",NULL
+"421","1502.25","0",NULL,"2","13","EXP_2026_04_64948","water bill","2026-04-15 14:09:47",NULL
+"422","1400.00","0",NULL,"19","18","EXP_2026_04_54019","1st payment for flowers, Magic Flowers","2026-04-15 21:24:45",NULL
+"423","100.00","1",NULL,NULL,"1","EXP_2026_04_47226","Getting to H for buying ram ","2026-04-16 13:12:30",NULL
+"424","35.00","1",NULL,NULL,"1","EXP_2026_04_26624","Concho M to get home from H","2026-04-16 13:13:08",NULL
+"425","750.00","0",NULL,"5","26","EXP_2026_04_27108","DDR3 8gb RAM, for homelab","2026-04-16 13:15:25",NULL
+"426","107.04","0",NULL,"3","1","EXP_2026_04_54387","getting job early","2026-04-16 13:15:53",NULL
+"427","85.00","1",NULL,NULL,"3","EXP_2026_04_44553","Chocolate twix","2026-04-17 13:33:13","2026-04-17 20:52:57"
+"428","369.75","0","7",NULL,"8","EXP_2026_04_39496","Gelatina pelo, El Encanto","2026-04-17 13:34:26","2026-04-18 15:48:02"
+"429","450.00","0","7",NULL,"11","EXP_2026_04_94807","Insurance for ISI cc","2026-04-17 13:35:36","2026-04-18 15:48:43"
+"430","100.00","1",NULL,NULL,"3","EXP_2026_04_10368","Colmado, 3 bannanas and a tooth brush","2026-04-17 20:53:29",NULL
+"431","95.00","1",NULL,NULL,"1","EXP_2026_04_49535","Quaker and Rocky","2026-04-17 20:53:54",NULL
+"432","80.00","1",NULL,NULL,"8","EXP_2026_04_81426","Breakfast","2026-04-18 15:44:14",NULL
+"433","266.00","0",NULL,"2","1","EXP_2026_04_25467","Getting to Alice's from work, friday afternoon","2026-04-18 15:45:06",NULL
+"434","150.00","1",NULL,NULL,"1","EXP_2026_04_57418","getting home from Alice's, friday night","2026-04-18 15:45:17","2026-04-18 15:45:39"
+"435","115.00","1",NULL,NULL,"1","EXP_2026_04_31978","getting job early","2026-04-18 15:45:28",NULL
+"436","1400.00","0",NULL,"19","18","EXP_2026_04_93036","2nd payment Flowers","2026-04-18 15:46:10","2026-04-18 15:46:36"
+"437","20.00","1",NULL,NULL,"3","EXP_2026_04_88357","peanutts","2026-04-18 15:54:54",NULL
+"438","1493.68","0","7",NULL,"8","EXP_2026_04_49641","Shopping at Ole","2026-04-19 01:55:43",NULL
+"439","253.00","0","7",NULL,"8","EXP_2026_04_43994","Shopping at Merca jumbo","2026-04-19 01:59:26",NULL
+"440","465.00","0","7",NULL,"26","EXP_2026_04_70418","Courier payment","2026-04-19 01:59:49",NULL
+"441","285.00","1",NULL,NULL,"1","EXP_2026_04_83043","for alice comming from and getting to her house","2026-04-19 17:17:22",NULL
+"442","65.00","1",NULL,NULL,"1","EXP_2026_04_15973","Getting to Alice's","2026-04-20 04:17:12",NULL
+"443","428.00","0","7",NULL,"26","EXP_2026_04_83386","Repisa flotante ikea","2026-04-20 04:18:12",NULL
+"444","188.02","0",NULL,"2","1","EXP_2026_04_06844","Getting home from Ikea","2026-04-20 04:23:42",NULL
+"445","142.87","0",NULL,"2","1","EXP_2026_04_34069","For Alice get to her home","2026-04-20 04:24:13",NULL
+"446","100.00","1",NULL,NULL,"8","EXP_2026_04_30878","Eggs","2026-04-20 13:09:21",NULL
+"447","404.01","0","7",NULL,"8","EXP_2026_04_00623","Shopping at Ole","2026-04-22 04:11:44",NULL
+"448","1794.98","0","7",NULL,"19","EXP_2026_04_11842","Aluxes, mexican food","2026-04-22 04:12:18",NULL
+"449","315.00","1",NULL,NULL,"1","EXP_2026_04_70931","all trips when hanging out on tuesday, for Alice's thesis","2026-04-22 04:15:07",NULL
+"450","400.00","0",NULL,"19","8","EXP_2026_04_22816","Barber shop","2026-04-22 04:18:04",NULL
+"451","1084.00","0","4",NULL,"13","EXP_2026_04_32795","Claro phone bill","2026-04-22 15:28:41",NULL
+"452","70.00","1",NULL,NULL,"15","EXP_2026_04_51484","2 concho A, monday afternoon and today","2026-04-22 21:59:54",NULL
+"453","95.00","1",NULL,NULL,"3","EXP_2026_04_31540","peanuts and chocolate","2026-04-24 13:54:43",NULL
+"454","35.00","1",NULL,NULL,"15","EXP_2026_04_99692","Concho A, Thursday afternoon","2026-04-24 13:55:29",NULL
+"455","967.14","0","7",NULL,"8","EXP_2026_04_52157","Shopping at Ole","2026-04-24 13:56:23",NULL
+"456","230.00","1",NULL,NULL,"1","EXP_2026_04_00592","Getting job early, friday and saturday morning","2026-04-25 12:44:04",NULL
+"457","70.00","1",NULL,NULL,"15","EXP_2026_04_92374","2 Concho A, Friday Afternoon and Saturday afternoon","2026-04-25 12:44:46",NULL
+"458","85.00","1",NULL,NULL,"3","EXP_2026_04_02422","Breakfast","2026-04-25 12:45:06",NULL
+"459","366.25","0","7",NULL,"8","EXP_2026_04_61858","Shopping at El Encanto","2026-04-25 12:50:54",NULL
+"460","280.00","1",NULL,NULL,"1","EXP_2026_04_29675","for alice to come from and get to her house","2026-04-26 03:20:27",NULL
+"461","211.53","0","4",NULL,"3","EXP_2026_04_06154","Helados bon","2026-04-26 03:24:00",NULL
+"462","120.00","1",NULL,NULL,"3","EXP_2026_04_46101","Beer","2026-04-26 03:24:50",NULL
+"463","165.00","0","4",NULL,"8","EXP_2026_04_27162","Shopping at Ole, Bagels","2026-04-26 03:26:15",NULL
+"466","2500.00","0",NULL,"5","26","EXP_2026_04_00995","SSD 256gb and RAM DDR3 8gb","2026-04-27 18:04:28",NULL
+"467","200.00","1",NULL,NULL,"1","EXP_2026_04_07707","getting home from Alice's, Sunday night","2026-04-27 18:04:42",NULL
+"468","50.00","1",NULL,NULL,"1","EXP_2026_04_75976","getting home from la rotonada","2026-04-28 20:54:12",NULL
+"469","50.00","1",NULL,NULL,"1","EXP_2026_04_42610","getting home from la rotonada","2026-04-28 20:54:13",NULL
+"470","70.00","1",NULL,NULL,"15","EXP_2026_04_96667","2 Concho A, monday and tuesday afternoon","2026-04-28 20:54:52",NULL
+"471","40.00","1",NULL,NULL,"3","EXP_2026_04_13460","peanuts","2026-04-28 21:12:36",NULL
+"472","95.00","1",NULL,NULL,"3","EXP_2026_04_74182","Hersheys","2026-04-28 21:12:50",NULL
+"473","45.00","1",NULL,NULL,"3","EXP_2026_04_10217","Chocolate","2026-04-30 04:01:26",NULL
+"474","105.00","1",NULL,NULL,"1","EXP_2026_04_42304","getting job early","2026-04-30 04:01:49",NULL
+"475","35.00","1",NULL,NULL,"15","EXP_2026_04_17601","Concho A, Wednesday afternoon","2026-04-30 04:02:54",NULL
+"476","599.00","0","7",NULL,"10","EXP_2026_04_74355","KFC due to I couldnt bring food","2026-04-30 19:32:00",NULL
+"477","395.00","0","4",NULL,"13","EXP_2026_05_40602","Uber one","2026-04-30 18:08:00","2026-05-07 13:27:51"
+"478","430.00","0","7",NULL,"18","EXP_2026_05_95478","Helados bon ","2026-05-01 20:52:00","2026-05-03 02:35:40"
+"479","150.00","1",NULL,NULL,"1","EXP_2026_05_46257","Getting to Alice's","2026-05-01 22:28:00","2026-05-03 02:34:54"
+"480","130.00","1",NULL,NULL,"1","EXP_2026_05_30284","getting job early","2026-05-02 22:28:00","2026-05-03 02:33:33"
+"481","788.75","0","7",NULL,"8","EXP_2026_05_88479","Shopping at Ole","2026-05-02 22:35:00",NULL
+"482","170.00","1",NULL,NULL,"3","EXP_2026_05_22916","Presidente beer ","2026-05-02 22:48:00",NULL
+"483","70.00","1",NULL,NULL,"1","EXP_2026_05_98191","Getting to Alice's","2026-05-02 22:48:00",NULL
+"484","384.90","0","7",NULL,"8","EXP_2026_05_67840","Shopping at El Nacional","2026-05-04 19:30:00",NULL
+"485","155.00","1",NULL,NULL,"1","EXP_2026_05_68369","For Alice to get to her home","2026-05-03 19:43:00",NULL
+"486","125.00","1",NULL,NULL,"1","EXP_2026_05_20652","Getting to Alice's ","2026-05-04 19:43:00",NULL
+"487","150.00","1",NULL,NULL,"1","EXP_2026_05_27128","Getting el Nacional from Alice's","2026-05-04 19:44:00",NULL
+"488","23.00","0",NULL,"3","1","EXP_2026_05_57308","Delivery's fee","2026-05-04 19:49:00","2026-05-04 23:56:40"
+"489","332.41","0",NULL,"3","13","EXP_2026_05_18176","YouTube Primium","2026-05-03 19:53:00","2026-05-04 23:56:00"
+"490","170.00","1",NULL,NULL,"1","EXP_2026_05_25926","getting home from Alice's","2026-05-04 21:00:00",NULL
+"491","104.43","0",NULL,"2","1","EXP_2026_05_51659","getting job early","2026-05-05 09:00:00",NULL
+"492","35.00","1",NULL,NULL,"15","EXP_2026_05_50759","Concho A","2026-05-06 18:10:00","2026-05-07 13:31:39"
+"493","35.00","1",NULL,NULL,"15","EXP_2026_05_76247","Concho A","2026-05-07 09:33:00",NULL
+"494","100.00","1",NULL,NULL,"3","EXP_2026_05_41631","Breakfast, quaker and jugo rica","2026-05-07 09:33:00",NULL
+"495","35.00","1",NULL,NULL,"15","EXP_2026_05_05479","Concho A","2026-05-08 18:00:00",NULL
+"496","110.00","1",NULL,NULL,"1","EXP_2026_05_81451","getting job early","2026-05-08 08:32:00",NULL
+"497","35.00","1",NULL,NULL,"15","EXP_2026_05_17450","Concho A","2026-05-08 20:33:00",NULL
+"498","35.00","1",NULL,NULL,"15","EXP_2026_05_82585","Concho A","2026-05-08 20:33:00",NULL
+"499","460.36","0","7",NULL,"8","EXP_2026_05_54409","Shopping at Ole","2026-05-09 17:21:00","2026-05-10 14:32:13"
+"500","453.85","0","7",NULL,"1","EXP_2026_05_55924","Shopping at Jumbo","2026-05-09 21:32:00",NULL
+"501","485.00","1",NULL,NULL,"1","EXP_2026_05_39265","All ubers this saturday","2026-05-09 21:38:00",NULL
+"502","70.00","1",NULL,NULL,"15","EXP_2026_05_60257","2 Concho A","2026-05-09 13:05:00","2026-05-10 14:43:00"
+"503","300.01","0","7",NULL,"19","EXP_2026_05_18960","Krispry Kreme","2026-05-10 16:28:00",NULL
+"504","250.00","0","7",NULL,"19","EXP_2026_05_62208","Helados bon","2026-05-10 16:29:00",NULL
+"505","300.00","0","7",NULL,"19","EXP_2026_05_81774","Dominos","2026-05-10 16:29:00","2026-05-11 20:37:21"
+"506","105.00","1",NULL,NULL,"1","EXP_2026_05_12933","getting to Alice's","2026-05-10 16:36:00",NULL
+"507","150.00","1",NULL,NULL,"1","EXP_2026_05_99356","Getting to Krispry Kreme from Alice's","2026-05-10 16:37:00",NULL
+"508","150.00","1",NULL,NULL,"1","EXP_2026_05_81386","Getting to Alice's from Agora","2026-05-10 16:37:00",NULL
+"509","125.00","1",NULL,NULL,"1","EXP_2026_05_71554","getting home from Alice's","2026-05-10 16:39:00",NULL
+"510","400.00","0",NULL,"19","8","EXP_2026_05_40901","Barber shop","2026-05-10 16:39:00",NULL
+"511","35.00","1",NULL,NULL,"15","EXP_2026_05_93761","Concho A","2026-05-11 18:02:00",NULL
+"512","35.00","1",NULL,NULL,"15","EXP_2026_05_42634","Concho A","2026-05-12 18:02:00",NULL
+"513","240.00","0","7",NULL,"18","EXP_2026_05_25128","Courier I pay for Alice","2026-05-12 18:13:00",NULL
+"514","85.00","1",NULL,NULL,"3","EXP_2026_05_41003","Twix","2026-05-13 15:54:00",NULL
+"515","70.00","1",NULL,NULL,"15","EXP_2026_05_24950","2 Concho A","2026-05-13 18:34:00",NULL
+"516","35.00","1",NULL,NULL,"15","EXP_2026_05_54001","Concho A","2026-05-14 18:00:00","2026-05-15 13:21:28"
+"517","50.00","1",NULL,NULL,"1","EXP_2026_05_52515","getting home from Alice's grandma's house","2026-05-14 19:21:00",NULL
+"518","110.00","1",NULL,NULL,"1","EXP_2026_05_42053","getting job early","2026-05-15 08:32:00","2026-05-15 13:21:11"
+"519","150.00","1",NULL,NULL,"8","EXP_2026_05_45087","Chuleta at colmado","2026-05-14 22:00:00",NULL
+"521","1500.00","0",NULL,"19","25","EXP_2026_05_27698","savings","2026-05-15 09:37:00",NULL
+"522","1502.25","0",NULL,"2","13","EXP_2026_05_57235","water bill","2026-05-15 09:38:00","2026-05-15 13:42:20"
+"523","1084.00","0","7",NULL,"13","EXP_2026_05_97975","Claro phone bill","2026-05-15 09:48:00","2026-05-15 13:47:38"
+"524","35.00","1",NULL,NULL,"15","EXP_2026_05_97693","Concho A","2026-05-15 18:05:00",NULL
+"525","120.00","1",NULL,NULL,"1","EXP_2026_05_65286","getting job early","2026-05-16 08:36:00",NULL
+"526","70.00","1",NULL,NULL,"1","EXP_2026_05_70436","Getting to Bella terra's","2026-05-16 13:06:00",NULL
+"527","100.00","1",NULL,NULL,"15","EXP_2026_05_51860","Bus to moca","2026-05-16 13:12:00",NULL
+"528","50.00","1",NULL,NULL,"15","EXP_2026_05_94770","Concho from moca to guanabano ","2026-05-16 14:11:00",NULL
+"529","250.00","1",NULL,NULL,"1","EXP_2026_05_70086","Moto concho from guanabano to moca","2026-05-17 09:35:00",NULL
+"530","39.50","0","4",NULL,"1","EXP_2026_05_69462","Pizza","2026-05-17 20:16:00",NULL
+"531","99.91","0","7",NULL,"1","EXP_2026_05_00420","Apples","2026-05-17 09:42:00",NULL
+"532","280.00","1",NULL,NULL,"1","EXP_2026_05_27003","Alice's ubers","2026-05-17 22:03:00",NULL
+"533","150.00","1",NULL,NULL,"1","EXP_2026_05_54735","getting job early","2026-05-18 10:29:00",NULL
+"534","35.00","1",NULL,NULL,"1","EXP_2026_05_05839","Concho A","2026-05-18 18:05:00",NULL
+"535","110.00","1",NULL,NULL,"1","EXP_2026_05_46528","getting job early","2026-05-19 08:35:00",NULL
+"536","35.00","1",NULL,NULL,"3","EXP_2026_05_99175","Breakfast","2026-05-19 10:46:00",NULL
+"537","55.00","1",NULL,NULL,"3","EXP_2026_05_66410","Chokies","2026-05-19 17:18:00",NULL
+"538","686.10","0","7",NULL,"8","EXP_2026_05_54810","Shopping at Ole","2026-05-19 21:32:00",NULL
+"539","189.84","0","7",NULL,"3","EXP_2026_05_01016","helados bon","2026-05-20 14:33:00","2026-05-20 18:33:40"
+"540","200.00","1",NULL,NULL,"18","EXP_2026_05_37407","Caligrafia","2026-05-20 14:59:00",NULL
+"541","179.88","0",NULL,"3","13","EXP_2026_05_20449","linux vps","2026-05-21 10:03:00",NULL
+"542","55.00","1",NULL,NULL,"3","EXP_2026_05_12888","Chokies","2026-05-21 10:05:00",NULL
+"543","35.00","1",NULL,NULL,"15","EXP_2026_05_85752","Concho A","2026-05-21 19:57:00",NULL
+"544","70.00","1",NULL,NULL,"1","EXP_2026_05_69658","Botellon de agua","2026-05-21 19:57:00",NULL
+"545","70.00","1",NULL,NULL,"1","EXP_2026_05_00630","2 concho A, Thursday and Friday afternoo","2026-05-22 20:07:00",NULL
+"546","45.00","1",NULL,NULL,"3","EXP_2026_05_39177","Chocolate","2026-05-22 20:08:00",NULL
+"547","130.00","1",NULL,NULL,"1","EXP_2026_05_66581","getting job early","2026-05-23 07:28:00","2026-05-24 04:32:38"
+"548","100.00","1",NULL,NULL,"1","EXP_2026_05_40022","Coca cola","2026-05-23 12:32:00",NULL
+"550","126.65","0","4",NULL,"1","EXP_2026_05_18616","Getting to Alice's","2026-05-23 17:54:00","2026-05-24 04:35:37"
+"551","217.32","0","4",NULL,"1","EXP_2026_05_23320","coming back from alice's","2026-05-24 00:34:00","2026-05-24 04:36:19"
+"552","1054.84","0","7",NULL,"8","EXP_2026_05_08976","Shopping at Merca jumbo","2026-05-25 00:32:00",NULL
+"553","400.00","0",NULL,"19","1","EXP_2026_05_14553","Barber shop","2026-05-25 00:38:00",NULL
+"554","70.00","1",NULL,NULL,"15","EXP_2026_05_30812","2 concho A","2026-05-25 15:28:00",NULL
+"555","500.00","0",NULL,"19","18","EXP_2026_05_33310","Yuli's gift","2026-05-25 15:28:00",NULL
+"556","800.00","0",NULL,"5","8","EXP_2026_05_15540","Carta de buena conducta","2026-05-26 15:29:00","2026-05-26 19:28:11"
+"557","120.00","1",NULL,NULL,"3","EXP_2026_05_01460","Helados bon ","2026-05-26 19:42:00",NULL
+"558","35.00","1",NULL,NULL,"15","EXP_2026_05_29730","Concho A","2026-05-26 21:06:00","2026-05-27 13:16:12"
+"559","35.00","1",NULL,NULL,"15","EXP_2026_05_40165","Concho A","2026-05-27 09:17:00",NULL
+"560","2900.00","0",NULL,"5","8","EXP_2026_05_04504","Impuesto carnet de aprendizaje","2026-05-27 15:26:00",NULL
+"561","149.00","0","7",NULL,"3","EXP_2026_05_54118","Cookies at El encanto","2026-05-28 16:57:00","2026-05-28 20:59:44"
+"562","486.09","0","7",NULL,"8","EXP_2026_05_35784","Chicken and food taper container ","2026-05-28 16:58:00",NULL
+"563","300.00","1",NULL,NULL,"1","EXP_2026_05_46704","4 trips","2026-05-28 12:30:00","2026-05-29 16:31:49"
+"564","105.00","1",NULL,NULL,"15","EXP_2026_05_83965","3 concho A","2026-05-28 12:30:00",NULL
+"565","35.00","1",NULL,NULL,"15","EXP_2026_05_83135","Concho A","2026-05-29 12:31:00",NULL
+"566","50.00","1",NULL,NULL,"26","EXP_2026_05_90020","print","2026-05-29 12:32:00","2026-05-29 16:33:14"
+"567","45.00","1",NULL,NULL,"26","EXP_2026_05_90485","folders","2026-05-29 12:32:00",NULL
+"568","249.50","0","7",NULL,"1","EXP_2026_05_22171","KFC","2026-05-29 12:33:00",NULL
+"569","70.00","1",NULL,NULL,"15","EXP_2026_05_57837","2 concho A","2026-05-29 21:10:00",NULL
+"570","798.29","0","7",NULL,"8","EXP_2026_05_45053","Meats, at Ole","2026-05-29 21:11:00",NULL
+"571","79.00","0","7",NULL,"3","EXP_2026_05_13732","ruffles","2026-05-29 21:14:00",NULL
+"572","204.27","0","4",NULL,"28","EXP_2026_05_73382","App shows up I owe more money","2026-05-30 09:28:00",NULL
+"573","35.00","1",NULL,NULL,"18","EXP_2026_05_63294","I gave it away to some stranger","2026-05-30 14:01:00",NULL
+"574","105.00","1",NULL,NULL,"15","EXP_2026_05_72783","3 concho A","2026-05-30 14:01:00",NULL
+"575","140.00","1",NULL,NULL,"18","EXP_2026_05_08100","Courier","2026-05-30 14:02:00",NULL
+"576","210.00","1",NULL,NULL,"1","EXP_2026_06_63164","Uber's for Alice","2026-05-30 23:32:00",NULL
+"577","150.00","1",NULL,NULL,"1","EXP_2026_06_70730","getting home from Alice's","2026-05-31 19:32:00",NULL
+"578","900.00","1",NULL,NULL,"18","EXP_2026_06_75673","Flowers","2026-05-31 09:33:00",NULL
+"579","700.00","1",NULL,NULL,"26","EXP_2026_06_21211","Gas","2026-05-31 09:35:00",NULL
+"580","148.00","0","7",NULL,"1","EXP_2026_06_24053","Crema para Alice","2026-05-30 15:04:00",NULL
+"581","1500.00","0",NULL,"19","25","EXP_2026_06_81092","savings","2026-06-01 11:15:00",NULL
+"582","50.00","1",NULL,NULL,"3","EXP_2026_06_39180","Quaker","2026-06-01 11:16:00",NULL
+"583","95.55","0",NULL,"2","1","EXP_2026_06_08627","getting job early","2026-06-02 09:11:00",NULL
+"584","3000.00","0","7",NULL,"18","EXP_2026_06_92925","Abanico de techo, regalo de madres","2026-06-02 09:14:00",NULL
+"585","1030.00","0",NULL,"19","1","EXP_2026_06_57761","Mom's gift for Alice's mom","2026-06-02 09:18:00",NULL
